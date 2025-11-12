@@ -1,0 +1,126 @@
+/* .add{
+    width: 70%;
+    margin-left: max(5vw,25px);
+    margin-top:50px;
+    color:#6d6d6d;
+    font-size: 16px;
+
+}
+.add form{
+    gap: 20px;
+}
+.add-img-upload img{
+    width: 120px;
+
+}
+.add-product-name, .add-product-description{
+    width: max(40%,280px);
+}
+.add-product-name input, .add-product-description textarea{
+   padding: 10px;
+}
+.add-category-price{
+    display: flex;
+    gap: 30px;
+}
+.add-category-price select,.add-category-price input{
+    max-width: 120px;
+    padding: 10px;
+}
+.add-btn{
+    max-width: 120px;
+    border: none;
+    padding:10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+} */
+ .add {
+  width: 70%;
+  margin: 50px auto 0 auto; /* Center horizontally with top margin */
+  color: #6d6d6d;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-img-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.add-img-upload img {
+  width: 120px;
+  cursor: pointer;
+}
+
+.add-product-name,
+.add-product-description {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.add-product-name input,
+.add-product-description textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  resize: none;
+}
+
+.add-category-price {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.add-category-price select,
+.add-category-price input {
+  max-width: 150px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.add-btn {
+  max-width: 120px;
+  border: none;
+  padding: 10px;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: #333;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .add {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .add-category-price {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
